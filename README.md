@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Rohan P Suresh 👋</h1>
-  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;4.75%2B+Years+of+Experience;Mobile+%26+Web+Applications;AI+Integration+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;5%2B+Years+of+Experience;Mobile+%26+Web+Applications;AI+Integration+Enthusiast" alt="Typing SVG" />
 </div>
 
 <p align="center">
