@@ -14,7 +14,7 @@
 
 ### 👨‍💻 About Me
 
-I am a Full Stack Developer with **4.75 years of experience** building scalable web and mobile applications. My expertise lies in React, React Native, Next.js, NestJS, and Django, with a strong focus on performance, maintainable architecture, and seamless user experience. I have extensive experience in API design, real-time systems, and cloud deployments.
+I am a Full Stack Developer with **5+ years of experience** building scalable web and mobile applications. My expertise lies in React, React Native, Next.js, NestJS, and Django, with a strong focus on performance, maintainable architecture, and seamless user experience. I have extensive experience in API design, real-time systems, and cloud deployments.
 
 Throughout my career, I've led development teams, built high-performance web applications, delivered cross-platform mobile apps, and successfully integrated Generative AI and LLM APIs (Gemini, ChatGPT) into production environments.
 
